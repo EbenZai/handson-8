@@ -1,3 +1,6 @@
+package latihan1;
+
+
 public class MobilSport extends Mobil {
     // Properties tambahan
     private boolean turbo;

@@ -1,3 +1,5 @@
+package latihan1;
+
 public class BasicInheritancePractice {
     public static void main(String[] args) {
         /*
@@ -15,6 +17,7 @@ public class BasicInheritancePractice {
         //   merk: "Toyota", warna: "Hitam", tahun: 2022, jumlahPintu: 4, jenisBahanBakar: "Bensin"
         // - Panggil method displayInfo()
         // - Panggil method nyalakanAC()
+
 
         // Ekspektasi Output:
         // Constructor Kendaraan dipanggil

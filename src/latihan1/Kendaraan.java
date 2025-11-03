@@ -1,3 +1,4 @@
+package latihan1;
 public class Kendaraan {
     // Properties
     protected String merk;
@@ -9,13 +10,13 @@ public class Kendaraan {
     public Kendaraan(String merk, String warna, int tahunProduksi) {
         // TODO: Implementasi constructor
         // - Inisialisasi semua properties
-        super(merk,warna,tahunProduksi);
+
         // - Print pesan "Constructor Kendaraan dipanggil"
         System.out.println("Constructor Kendaraan dipanggil");
         this.merk=merk;
         this.warna=warna;
         this.tahunProduksi=tahunProduksi;
-        this.nomorRangka=merk.substring()
+        this.nomorRangka=merk.substring(0, 3).toUpperCase() + tahunProduksi + "001";
     }
 
     // Method untuk menampilkan info
@@ -37,8 +38,8 @@ public class Kendaraan {
     // Method untuk menghitung umur kendaraan
     public int hitungUmur() {
         // TODO: Return umur kendaraan (tahun sekarang - tahun produksi)
-intn tahunSekarang;
-        return tahunSekarang-tahunProduksi();
+int tahunSekarang=2025;
+        return tahunSekarang-tahunProduksi;
 
     }
 

@@ -11,16 +11,29 @@ public class MobilSport extends Mobil {
                       int jumlahPintu, String jenisBahanBakar,
                       boolean turbo, int kecepatanMaksimal) {
         // TODO: Implementasi constructor
+        super(merk,warna,tahunProduksi,jumlahPintu,jenisBahanBakar);
+        System.out.println("Constructur MobilSoprt dipanggil");
+        this.turbo=turbo;
+        this.kecepatanMaksimal=kecepatanMaksimal;
     }
 
     // Override method
     @Override
     public void displayInfo() {
         // TODO: Override dan tambahkan info MobilSport
+        super.displayInfo();
+        System.out.println("Turbo: " + (turbo ? "Ya" : "Tidak"));
+        System.out.println("Kecepatan Maksimal: " + kecepatanMaksimal + " km/jam");
     }
+
 
     // Method khusus MobilSport
     public void aktifkanTurbo() {
         // TODO: Print "TURBO DIAKTIFKAN! [merk] melaju dengan kecepatan maksimal!"
+        if (turbo) {
+            System.out.println("TURBO DIAKTIFKAN! " + merk + " melaju dengan kecepatan maksimal!");
+        } else {
+            System.out.println("Mobil ini tidak memiliki turbo");
+        }
     }
 }

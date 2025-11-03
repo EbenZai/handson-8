@@ -1,3 +1,4 @@
+package latihan1;
 public class Mobil extends Kendaraan {
     // Properties tambahan
     private int jumlahPintu;
@@ -8,8 +9,8 @@ public class Mobil extends Kendaraan {
         // TODO: Panggil constructor parent dengan super()
         super(merk, warna, tahunProduksi);
         // TODO: Inisialisasi properties tambahan
-        this.jumlahPintu=jumlahPintu;
-        this.jenisBahanBakar=jenisBahanBakar;
+        this.jumlahPintu = jumlahPintu;
+        this.jenisBahanBakar = jenisBahanBakar;
         // TODO: Print "Constructor Mobil dipanggil"
         System.out.println("Constuctor Mobil dipanggil");
     }
@@ -20,8 +21,8 @@ public class Mobil extends Kendaraan {
         // TODO: Panggil super.displayInfo() terlebih dahulu
         super.displayInfo();
         // TODO: Tambahkan informasi spesifik Mobil
-        System.out.println("Jumlah Pintu: "+ jumlahPintu);
-        System.out.println("Jenis Bahan Bakar: " +jenisBahanBakar );
+        System.out.println("Jumlah Pintu: " + jumlahPintu);
+        System.out.println("Jenis Bahan Bakar: " + jenisBahanBakar);
     }
 
     // Method tambahan khusus Mobil
@@ -34,4 +35,6 @@ public class Mobil extends Kendaraan {
     public int getJumlahPintu() {
         return jumlahPintu;
     }
+
 }
+
